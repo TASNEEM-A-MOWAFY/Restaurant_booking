@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Restaurant</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <a href="#menu">Menu</a>
+      <a href="#book">Book Table</a>
+      <a href="#hours">Opening Hours</a>
+    </header>
+
+    <main>
+      <div class="hero">
+        <h1>My Restaurant</h1>
+        <p>Welcome! Book your table easily</p>
+        <a class="button" href="#book">Book a Table</a>
+      </div>
+
+      <section id="menu">
+        <h2>Our Menu</h2>
+        <ul class="menu">
+          <li><span>Grilled Chicken</span><span>120 EGP</span></li>
+          <li><span>Beef Kofta</span><span>150 EGP</span></li>
+          <li><span>Mixed Grill</span><span>220 EGP</span></li>
+          <li><span>Fresh Garden Salad</span><span>60 EGP</span></li>
+          <li><span>Om Ali</span><span>55 EGP</span></li>
+        </ul>
+      </section>
+
+      <section id="book">
+        <div class="card">
+          <h2>Table Reservation</h2>
+          <form>
+            <label for="name">Your Name:</label>
+            <input
+              id="name"
+              type="text"
+              placeholder="Enter your name"
+              required
+            />
+
+            <label for="phone">Phone Number:</label>
+            <input id="phone" type="tel" placeholder="01012345678" required />
+
+            <label for="date">Date:</label>
+            <input id="date" type="date" required />
+
+            <label for="time">Time:</label>
+            <select id="time">
+              <option>6:00 PM</option>
+              <option>7:00 PM</option>
+              <option>8:00 PM</option>
+              <option>9:00 PM</option>
+            </select>
+
+            <label for="people">Number of People:</label>
+            <select id="people">
+              <option>1 Person</option>
+              <option>2 People</option>
+              <option>4 People</option>
+              <option>6 People</option>
+            </select>
+            <button type="button" onclick="bookNow()">Book Now</button>
+            <p
+              id="message"
+              style="text-align: center; font-weight: bold; margin-top: 16px"
+            ></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer id="hours">
+      <p>Open daily from 12:00 PM to 11:00 PM</p>
+      <p>Address: 15 Main Street | Phone: 010-1234-5678</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
